@@ -27,5 +27,5 @@ jobs:
 
       - name: Lint
         run: |
-          uv run ruff check expo_notifications tests
-          uv run ruff format --diff expo_notifications tests
+          uv run ruff check .
+          uv run ruff format --diff .
